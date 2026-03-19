@@ -1,5 +1,5 @@
 {
-  "name": "shopify-inventory-sync",
+  "name": "sheet-stock-sync",
   "version": "1.0.2",
   "private": true,
   "description": "Set Shopify stock levels from a CSV or a published Google Sheet, matched by SKU",
